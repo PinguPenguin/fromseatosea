@@ -410,6 +410,13 @@
 				}
 			}
 		}
+		region_state:NVS = {
+			remove_building = building_trade_center
+			remove_building = building_fishing_wharf
+			remove_building = building_barrack
+			remove_building = building_port
+			remove_building = building_naval_fortification
+		}
 	}
 
 	s:STATE_NEWFOUNDLAND = {
@@ -528,7 +535,7 @@
 				reserves = 1
 			}
 		}
-		# vanilla's HBC logging camp for Abitibi (common/history/buildings/05_north_america.txt, STATE_QUEBEC)
+		# Vanilla's HBC logging camp for Abitibi
 		region_state:HBC = {
 			create_building = {
 				building = "building_logging_camp"
@@ -1142,5 +1149,4 @@
 		region_state:ORG = {
 		}
 	}
-
 }
