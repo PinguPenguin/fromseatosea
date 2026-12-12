@@ -150,6 +150,7 @@ REPLACE:je_canada = {
 					NOT = { c:NEW ?= THIS }
 				}
 				is_subject = yes
+				country_is_colonial_or_company = yes
 				custom_tooltip = {
 					text = owns_all_confederate_canada_tt
 					c2c_owns_confederation_states = yes
@@ -194,6 +195,11 @@ REPLACE:je_canada = {
 							capital = {
 								is_in_geographic_region = geographic_region_greater_canada
 							}
+						}
+						any_subject_or_below = {
+							NOT = { c:NEW ?= THIS }
+							capital = { is_in_geographic_region = geographic_region_greater_canada }
+							c2c_owns_confederation_states = yes
 						}
 					}
 					trigger_event = { id = can_aus.6 }
