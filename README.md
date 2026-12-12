@@ -16,7 +16,17 @@ This repository was generated with the Victoria 3 Modding Co-op's [Mod Template 
 - A total overhaul
 - Changing core gameplay mechanics
 - Changing UI/UX
-- Adding any new IGs, goods, buildings, or units
+- Adding any new IGs, goods, buildings, or units (c2c's companies do get their own prestige goods)
+
+## Requirements
+- Victoria 3 1.15
+- [Community Mod Framework](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework), loaded before c2c
+
+c2c is **not** compatible with Community State Framework or with other mods that change the North American map:
+it ships its own state regions, provinces, hubs and railways. The mod warns you at game start if CMF is missing
+or CSF is loaded.
+
+[Hail, Columbia!](https://github.com/CaelReader/Hail--Columbia-) is no longer required. c2c's North America map are derived from Hail, Columbia.
 
 ## Getting Started
 **I recommend using [GitHub Desktop](https://desktop.github.com) to download**;

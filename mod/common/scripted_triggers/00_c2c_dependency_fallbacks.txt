@@ -1,11 +1,12 @@
-﻿csf_is_active_trigger = {
+﻿# Fallbacks for detection triggers that other mods define. The real
+# definitions use REPLACE_OR_CREATE in files that sort after this one.
+
+# Community State Framework
+csf_is_active_trigger = {
 	always = no
 }
 
-is_usfp_active = {
-	always = no
-}
-
+# Community Mod Framework
 community_framework_is_active = {
 	always = no
 }
