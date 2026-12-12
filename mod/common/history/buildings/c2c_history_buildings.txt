@@ -268,6 +268,35 @@
 		}
 	}
 
+	s:STATE_PRINCE_EDWARD_ISLAND = {
+		region_state:PEI = {
+			create_building = {
+				building = "building_wheat_farm"
+				reserves = 1
+				add_ownership = {
+					building = {
+						type = "building_wheat_farm"
+						country = "c:PEI"
+						levels = 1
+						region = "STATE_PRINCE_EDWARD_ISLAND"
+					}
+				}
+			}
+			create_building = {
+				building = "building_livestock_ranch"
+				reserves = 1
+				add_ownership = {
+					building = {
+						type = "building_livestock_ranch"
+						country = "c:PEI"
+						levels = 1
+						region = "STATE_PRINCE_EDWARD_ISLAND"
+					}
+				}
+			}
+		}
+	}
+
 	s:STATE_NEW_BRUNSWICK = {
 		region_state:NBS = {
 			remove_building = building_lead_mine
@@ -381,32 +410,6 @@
 				}
 			}
 		}
-		region_state:PEI = {
-			create_building = {
-				building = "building_wheat_farm"
-				reserves = 1
-				add_ownership = {
-					building = {
-						type = "building_wheat_farm"
-						country = "c:PEI"
-						levels = 1
-						region = "STATE_NEW_BRUNSWICK"
-					}
-				}
-			}
-			create_building = {
-				building = "building_livestock_ranch"
-				reserves = 1
-				add_ownership = {
-					building = {
-						type = "building_livestock_ranch"
-						country = "c:PEI"
-						levels = 1
-						region = "STATE_NEW_BRUNSWICK"
-					}
-				}
-			}
-		}
 	}
 
 	s:STATE_NEWFOUNDLAND = {
@@ -481,16 +484,6 @@
 				reserves = 1
 			}
 			create_building = {
-				building = "building_sulfur_mine"
-				add_ownership = {
-					country = {
-						country = "c:HBC"
-						levels = 1
-					}
-				}
-				reserves = 1
-			}
-			create_building = {
 				building = "building_logging_camp"
 				reserves = 1
 				add_ownership = {
@@ -518,17 +511,7 @@
 	}
 
 	s:STATE_NORTHWEST_TERRITORIES = {
-		region_state:usfp_INV = {
-			create_building = {
-				building = "building_logging_camp"
-				reserves = 1
-				add_ownership = {
-					country = {
-						country = "c:usfp_INV"
-						levels = 1
-					}
-				}
-			}
+		region_state:c2c_INV = {
 		}
 	}
 
@@ -543,6 +526,21 @@
 					}
 				}
 				reserves = 1
+			}
+		}
+		# vanilla's HBC logging camp for Abitibi (common/history/buildings/05_north_america.txt, STATE_QUEBEC)
+		region_state:HBC = {
+			create_building = {
+				building = "building_logging_camp"
+				add_ownership = {
+					company = {
+						type = company_hbc
+						country = "c:GBR"
+						levels = 1
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_saw_mills" "pm_no_equipment" "pm_road_carts" "pm_hardwood" }
 			}
 		}
 	}
@@ -1140,133 +1138,8 @@
 			}
 		}
 		region_state:HBC = {
-			create_building = {
-				building = "building_logging_camp"
-				reserves = 1
-				add_ownership = {
-					country = {
-						country = "c:HBC"
-						levels = 1
-					}
-				}
-			}
 		}
 		region_state:ORG = {
-		}
-	}
-
-	s:STATE_LABRADOR = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 2
-		}
-	}
-	s:STATE_QUEBEC_SAGUENAY = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 2
-		}
-	}
-	s:STATE_NOUVEAU_QUEBEC = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 3
-		}
-	}
-	s:STATE_ALGOMA = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 2
-		}
-	}
-	s:STATE_NORTHWEST_ONTARIO = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 3
-		}
-	}
-	s:STATE_MANITOBA = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 2
-		}
-	}
-	s:STATE_KEEWATIN = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 3
-		}
-	}
-	s:STATE_NORTHWEST_TERRITORIES = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 3
-		}
-	}
-	s:STATE_NUNAVUT = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 1
-		}
-	}
-	s:STATE_YUKON_TERRITORY = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 1
-		}
-	}
-	s:STATE_SASKATCHEWAN = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 1
-		}
-	}
-	s:STATE_NORTH_SASKATCHEWAN = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 2
-		}
-	}
-	s:STATE_ALBERTA = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 1
-		}
-	}
-	s:STATE_EDMONTON = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 1
-		}
-	}
-	s:STATE_ATHABASCA = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 3
-		}
-	}
-	s:STATE_BRITISH_COLUMBIA = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 1
-		}
-	}
-	s:STATE_VANCOUVER_ISLAND = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 1
-		}
-	}
-	s:STATE_BC_INTERIOR = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 2
-		}
-	}
-	s:STATE_UPPER_BC = {
-		change_resource_potential = {
-			type = building_usfp_fur_trapper
-			amount = 3
 		}
 	}
 
