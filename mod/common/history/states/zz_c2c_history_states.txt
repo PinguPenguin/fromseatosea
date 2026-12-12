@@ -900,6 +900,7 @@
 			}
 		}
 		add_homeland = cu:inuit
+		add_claim = c:HBC
 	}
 
 	s:STATE_NUNAVUT = {
@@ -1060,6 +1061,7 @@
 				x8c5744
 			}
 		}
+		add_claim = c:HBC
 	}
 
 	s:STATE_PRINCE_EDWARD_ISLAND = {
