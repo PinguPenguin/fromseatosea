@@ -515,17 +515,6 @@ company_c2c_abitibi_power_and_paper = {
 		building_tooling_workshop
 	}
 
-	possible_prestige_goods = {
-		prestige_good_generic_paper
-	}
-
-	prestige_goods_trigger = {
-		custom_tooltip = {
-			text = je_prestige_goods_paper_complete_tt
-			has_variable = prestige_good_generic_paper_var
-		}
-	}
-
 	potential = {
 		has_interest_marker_in_region = sr:region_canada
 	}
@@ -745,17 +734,6 @@ company_c2c_canada_packers = {
 
 	extension_building_types = {
 		building_wheat_farm
-	}
-
-	possible_prestige_goods = {
-		prestige_good_generic_meat
-	}
-
-	prestige_goods_trigger = {
-		custom_tooltip = {
-			text = je_prestige_goods_meat_complete_tt
-			has_variable = prestige_good_generic_meat_var
-		}
 	}
 
 	potential = {
