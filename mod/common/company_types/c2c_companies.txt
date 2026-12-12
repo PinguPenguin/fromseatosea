@@ -603,7 +603,7 @@ company_c2c_noranda_mines = {
 
 	flavored_company = yes
 
-	preferred_headquarters = { STATE_QUEBEC }
+	preferred_headquarters = { STATE_NOUVEAU_QUEBEC }
 
 	building_types = {
 		building_copper_mine
@@ -624,7 +624,6 @@ company_c2c_noranda_mines = {
 		hidden_trigger = { # Hide attainable if it's always fulfilled by possible
 			any_scope_state = {
 				OR = {
-					state_region = s:STATE_QUEBEC
 					state_region = s:STATE_NOUVEAU_QUEBEC
 					state_region = s:STATE_QUEBEC_SAGUENAY
 					state_region = s:STATE_ALGOMA
@@ -637,7 +636,6 @@ company_c2c_noranda_mines = {
 		has_technology_researched = dynamite
 		any_scope_state = {
 			OR = {
-				state_region = s:STATE_QUEBEC
 				state_region = s:STATE_NOUVEAU_QUEBEC
 				state_region = s:STATE_QUEBEC_SAGUENAY
 				state_region = s:STATE_ALGOMA
@@ -656,8 +654,8 @@ company_c2c_noranda_mines = {
 	}
 
 	prosperity_modifier = {
-		country_gold_reserve_limit_mult = 0.1
-		state_colony_growth_creation_factor = 0.1
+		country_minting_mult = 0.05
+		country_production_tech_spread_mult = 0.05
 		building_group_bg_mining_standard_of_living_add = 0.5
 	}
 
@@ -665,7 +663,6 @@ company_c2c_noranda_mines = {
 		has_technology_researched = dynamite
 		any_scope_state = {
 			OR = {
-				state_region = s:STATE_QUEBEC
 				state_region = s:STATE_NOUVEAU_QUEBEC
 				state_region = s:STATE_QUEBEC_SAGUENAY
 				state_region = s:STATE_ALGOMA
@@ -679,7 +676,6 @@ company_c2c_noranda_mines = {
 			level = 5
 			state_trigger = {
 				OR = {
-					state_region = s:STATE_QUEBEC
 					state_region = s:STATE_NOUVEAU_QUEBEC
 					state_region = s:STATE_QUEBEC_SAGUENAY
 					state_region = s:STATE_ALGOMA
@@ -691,7 +687,6 @@ company_c2c_noranda_mines = {
 			level = 5
 			state_trigger = {
 				OR = {
-					state_region = s:STATE_QUEBEC
 					state_region = s:STATE_NOUVEAU_QUEBEC
 					state_region = s:STATE_QUEBEC_SAGUENAY
 					state_region = s:STATE_ALGOMA
@@ -703,7 +698,6 @@ company_c2c_noranda_mines = {
 			level = 5
 			state_trigger = {
 				OR = {
-					state_region = s:STATE_QUEBEC
 					state_region = s:STATE_NOUVEAU_QUEBEC
 					state_region = s:STATE_QUEBEC_SAGUENAY
 					state_region = s:STATE_ALGOMA
