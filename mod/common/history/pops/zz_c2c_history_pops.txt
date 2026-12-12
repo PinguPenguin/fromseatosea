@@ -479,29 +479,9 @@
 				percent = 1
 			}
 			create_pop = {
-				culture = cree
-				religion = animist
-				size = 5140
-			}
-			create_pop = {
 				culture = inuit
 				religion = animist
 				size = 3515
-			}
-			create_pop = {
-				culture = metis
-				religion = protestant
-				size = 2057
-			}
-			create_pop = {
-				culture = metis
-				religion = catholic
-				size = 2317
-			}
-			create_pop = {
-				culture = anglo_canadian
-				religion = protestant
-				size = 2201
 			}
 		}
 		region_state:HBC = {
@@ -580,26 +560,6 @@
 				culture = inuit
 				religion = animist
 				size = 13500
-			}
-			create_pop = {
-				culture = cree
-				religion = animist
-				size = 5000
-			}
-			create_pop = {
-				culture = metis
-				religion = catholic
-				size = 2000
-			}
-			create_pop = {
-				culture = metis
-				religion = animist
-				size = 1250
-			}
-			create_pop = {
-				culture = anglo_canadian
-				religion = protestant
-				size = 2000
 			}
 		}
 		region_state:HBC = {
@@ -920,24 +880,9 @@
 				percent = 1
 			}
 			create_pop = {
-				culture = inuit
-				religion = animist
-				size = 1014
-			}
-			create_pop = {
-				culture = metis
-				religion = animist
-				size = 1208
-			}
-			create_pop = {
-				culture = anglo_canadian
-				religion = protestant
-				size = 1136
-			}
-			create_pop = {
 				culture = athabaskan
 				religion = animist
-				size = 1200
+				size = 2500
 			}
 		}
 		region_state:c2c_IPQ = {
@@ -984,7 +929,7 @@
 			create_pop = {
 				culture = athabaskan
 				religion = animist
-				size = 5625
+				size = 2000
 			}
 		}
 		region_state:c2c_SVY = {
@@ -1001,7 +946,7 @@
 			create_pop = {
 				culture = athabaskan
 				religion = animist
-				size = 4375
+				size = 1500
 			}
 		}
 	}
