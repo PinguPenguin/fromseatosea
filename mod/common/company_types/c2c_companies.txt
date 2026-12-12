@@ -329,7 +329,7 @@ company_c2c_northern_electric = {
 # Canadian Western Lumber Co.
 company_c2c_canadian_western_lumber = {
 	icon = "gfx/interface/icons/company_icons/historical_company_icons/c2c_canadian_western_lumber.dds"
-	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_farm_corn.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_plantation.dds"
 
 	flavored_company = yes
 
@@ -344,7 +344,7 @@ company_c2c_canadian_western_lumber = {
 	}
 
 	possible_prestige_goods = {
-		prestige_good_c2c_pacific_cedar
+		prestige_good_c2c_bc_douglas_fir
 	}
 
 	potential = {
@@ -400,9 +400,9 @@ company_c2c_canadian_western_lumber = {
 	}
 }
 
-# Dominion Coal and Steel Corporation
-company_c2c_dominion_coal_and_steel = {
-	icon = "gfx/interface/icons/company_icons/historical_company_icons/c2c_dominion_coal_and_steel.dds"
+# Dominion Steel and Coal Corporation
+company_c2c_dominion_steel_and_coal = {
+	icon = "gfx/interface/icons/company_icons/historical_company_icons/c2c_dominion_steel_and_coal.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_heavy.dds"
 
 	flavored_company = yes
@@ -515,17 +515,6 @@ company_c2c_abitibi_power_and_paper = {
 		building_tooling_workshop
 	}
 
-	possible_prestige_goods = {
-		prestige_good_generic_paper
-	}
-
-	prestige_goods_trigger = {
-		custom_tooltip = {
-			text = je_prestige_goods_paper_complete_tt
-			has_variable = prestige_good_generic_paper_var
-		}
-	}
-
 	potential = {
 		has_interest_marker_in_region = sr:region_canada
 	}
@@ -614,9 +603,10 @@ company_c2c_noranda_mines = {
 
 	flavored_company = yes
 
-	preferred_headquarters = { STATE_NOUVEAU_QUEBEC }
+	preferred_headquarters = { STATE_QUEBEC }
 
 	building_types = {
+		building_copper_mine
 		building_lead_mine
 		building_gold_mine
 		building_iron_mine
@@ -634,6 +624,7 @@ company_c2c_noranda_mines = {
 		hidden_trigger = { # Hide attainable if it's always fulfilled by possible
 			any_scope_state = {
 				OR = {
+					state_region = s:STATE_QUEBEC
 					state_region = s:STATE_NOUVEAU_QUEBEC
 					state_region = s:STATE_QUEBEC_SAGUENAY
 					state_region = s:STATE_ALGOMA
@@ -646,6 +637,7 @@ company_c2c_noranda_mines = {
 		has_technology_researched = dynamite
 		any_scope_state = {
 			OR = {
+				state_region = s:STATE_QUEBEC
 				state_region = s:STATE_NOUVEAU_QUEBEC
 				state_region = s:STATE_QUEBEC_SAGUENAY
 				state_region = s:STATE_ALGOMA
@@ -653,6 +645,7 @@ company_c2c_noranda_mines = {
 			is_incorporated = yes
 			any_scope_building = {
 				OR = {
+					is_building_type = building_copper_mine
 					is_building_type = building_lead_mine
 					is_building_type = building_gold_mine
 					is_building_type = building_iron_mine
@@ -663,8 +656,8 @@ company_c2c_noranda_mines = {
 	}
 
 	prosperity_modifier = {
-		country_minting_mult = 0.05
-		country_production_tech_spread_mult = 0.05
+		country_gold_reserve_limit_mult = 0.1
+		state_colony_growth_creation_factor = 0.1
 		building_group_bg_mining_standard_of_living_add = 0.5
 	}
 
@@ -672,6 +665,7 @@ company_c2c_noranda_mines = {
 		has_technology_researched = dynamite
 		any_scope_state = {
 			OR = {
+				state_region = s:STATE_QUEBEC
 				state_region = s:STATE_NOUVEAU_QUEBEC
 				state_region = s:STATE_QUEBEC_SAGUENAY
 				state_region = s:STATE_ALGOMA
@@ -681,10 +675,23 @@ company_c2c_noranda_mines = {
 	}
 
 	ai_construction_targets = {
+		building_copper_mine = {
+			level = 5
+			state_trigger = {
+				OR = {
+					state_region = s:STATE_QUEBEC
+					state_region = s:STATE_NOUVEAU_QUEBEC
+					state_region = s:STATE_QUEBEC_SAGUENAY
+					state_region = s:STATE_ALGOMA
+				}
+				is_incorporated = yes
+			}
+		}
 		building_lead_mine = {
 			level = 5
 			state_trigger = {
 				OR = {
+					state_region = s:STATE_QUEBEC
 					state_region = s:STATE_NOUVEAU_QUEBEC
 					state_region = s:STATE_QUEBEC_SAGUENAY
 					state_region = s:STATE_ALGOMA
@@ -696,6 +703,7 @@ company_c2c_noranda_mines = {
 			level = 5
 			state_trigger = {
 				OR = {
+					state_region = s:STATE_QUEBEC
 					state_region = s:STATE_NOUVEAU_QUEBEC
 					state_region = s:STATE_QUEBEC_SAGUENAY
 					state_region = s:STATE_ALGOMA
@@ -726,17 +734,6 @@ company_c2c_canada_packers = {
 
 	extension_building_types = {
 		building_wheat_farm
-	}
-
-	possible_prestige_goods = {
-		prestige_good_generic_meat
-	}
-
-	prestige_goods_trigger = {
-		custom_tooltip = {
-			text = je_prestige_goods_meat_complete_tt
-			has_variable = prestige_good_generic_meat_var
-		}
 	}
 
 	potential = {
