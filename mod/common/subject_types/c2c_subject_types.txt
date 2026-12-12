@@ -1,4 +1,4 @@
-﻿subject_type_c2c_self_governing_colony = {
+﻿subject_type_c2c_responsible_colony = {
 	allow_change_country_flag = yes
 	use_overlord_map_color = yes
 	use_overlord_ruler = no
@@ -14,7 +14,7 @@
 	forced_into_overlord_revolution = yes
 	re_establish_war_goal = make_dominion
 
-	diplomatic_action = c2c_self_governing_colony
+	diplomatic_action = c2c_responsible_colony
 
 	autonomy_level = 1
 	category = same_as_puppet
@@ -75,7 +75,7 @@ subject_type_c2c_self_governing_dominion = {
 	category = same_as_personal_union
 
 	lower_autonomy_subject_type_alternatives = {
-		subject_type_c2c_self_governing_colony
+		subject_type_c2c_responsible_colony
 		subject_type_colony
 	}
 
