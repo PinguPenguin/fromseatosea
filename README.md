@@ -3,7 +3,10 @@
 A modification for the Paradox Interactive game, "Victoria 3".
 This mod is still in *very* early development. It aims to give the player an improved gameplay experience in Canada by overhauling the states/provinces, adding resources, companies, and (eventually) flavour events and journal entries.
 
-If you are not a developer and are testing the development branch, check this page regularly!
+## Testing 2.3.0
+
+Start a new 1836 campaign. Saves from 2.2.1 and earlier are incompatible with the new map.
+Prince Edward Island now has its own state, with Charlottetown as its city.
 
 This repository was generated with the Victoria 3 Modding Co-op's [Mod Template repo](https://github.com/Victoria-3-Modding-Co-op/Mod-Template).
 
@@ -22,11 +25,12 @@ This repository was generated with the Victoria 3 Modding Co-op's [Mod Template 
 - Victoria 3 1.15
 - [Community Mod Framework](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework), loaded before c2c
 
-c2c is **not** compatible with Community State Framework or with other mods that change the North American map:
-it ships its own state regions, provinces, hubs and railways. The mod warns you at game start if CMF is missing
-or CSF is loaded.
+Use a playset with just Community Mod Framework and From Sea to Sea, in that order.
+Disable Community State Framework and other mods that replace the North American map.
 
-[Hail, Columbia!](https://github.com/CaelReader/Hail--Columbia-) is no longer required. c2c's North America map are derived from Hail, Columbia.
+[Hail, Columbia!](https://github.com/CaelReader/Hail--Columbia-) is no longer required.
+Disable it for this playset. From Sea to Sea adapts Canadian nations and history from CaelReader's
+work with permission. See the [credits](documentation/CREDITS.txt).
 
 ## Getting Started
 **I recommend using [GitHub Desktop](https://desktop.github.com) to download**;
