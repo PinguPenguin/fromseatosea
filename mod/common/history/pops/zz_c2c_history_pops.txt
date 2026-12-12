@@ -1014,7 +1014,7 @@
 			create_pop = {
 				culture = salish
 				religion = animist
-				size = 2600
+				size = 6000
 			}
 		}
 		region_state:c2c_SYX = {
@@ -1034,7 +1034,7 @@
 			create_pop = {
 				culture = salish
 				religion = animist
-				size = 1000
+				size = 3000
 			}
 		}
 		region_state:c2c_WKS = {
@@ -1044,7 +1044,7 @@
 			create_pop = {
 				culture = salish
 				religion = animist
-				size = 2432
+				size = 9000
 			}
 		}
 		region_state:c2c_DKL = {
@@ -1071,7 +1071,7 @@
 			create_pop = {
 				culture = salish
 				religion = animist
-				size = 2625
+				size = 5000
 			}
 		}
 	}
@@ -1093,14 +1093,14 @@
 			create_pop = {
 				culture = athabaskan
 				religion = animist
-				size = 10000
+				size = 3000
 			}
 		}
 		region_state:c2c_HDA = {
 			create_pop = {
 				culture = salish
 				religion = animist
-				size = 5000
+				size = 7000
 			}
 		}
 		region_state:c2c_SVY = {
@@ -1114,21 +1114,21 @@
 			create_pop = {
 				culture = athabaskan
 				religion = animist
-				size = 20000
+				size = 5000
 			}
 		}
 		region_state:c2c_TSI = {
 			create_pop = {
 				culture = athabaskan
 				religion = animist
-				size = 5000
+				size = 8000
 			}
 		}
 		region_state:c2c_WKS = {
 			create_pop = {
 				culture = salish
 				religion = animist
-				size = 1216
+				size = 3000
 			}
 		}
 	}
@@ -1155,7 +1155,7 @@
 			create_pop = {
 				culture = salish
 				religion = animist
-				size = 1352
+				size = 6000
 			}
 		}
 	}
