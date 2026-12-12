@@ -9,6 +9,16 @@
 	}
 }
 
+state_trait_c2c_boreal_forests = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_lumber.dds"
+
+	modifier = {
+		building_group_bg_logging_throughput_add = 0.25
+		state_construction_mult = -0.1
+		state_infrastructure_mult = -0.1
+	}
+}
+
 state_trait_c2c_prince_rupert_harbour = {
 	icon = "gfx/interface/icons/state_trait_icons/fjords.dds"
 	modifier = {
@@ -22,6 +32,13 @@ state_trait_c2c_belle_isle_whaling = {
 	icon = "gfx/interface/icons/state_trait_icons/resources_whales.dds"
 	modifier = {
 		building_group_bg_whaling_throughput_add = 0.1
+	}
+}
+
+state_trait_c2c_gulf_fisheries = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_fish.dds"
+	modifier = {
+		building_group_bg_fishing_throughput_add = 0.2
 	}
 }
 
@@ -52,6 +69,20 @@ state_trait_c2c_crowsnest_coalfield = {
 	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
+	}
+}
+
+state_trait_c2c_turner_valley_oil_fields = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_oil.dds"
+	modifier = {
+		building_group_bg_oil_extraction_throughput_add = 0.1
+	}
+}
+
+state_trait_c2c_leduc_oil_fields = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_oil.dds"
+	modifier = {
+		building_group_bg_oil_extraction_throughput_add = 0.1
 	}
 }
 
